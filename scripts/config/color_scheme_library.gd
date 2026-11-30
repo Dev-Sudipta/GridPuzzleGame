@@ -5,10 +5,10 @@ extends Reference
 
 static func all() -> Array:
 	return [
-		_make("Blue / Dark Blue", Color("a9cbff"), Color("4a6fb8"), Color("1f2b47")),
-		_make("Peach / Rose", Color("ffd2b8"), Color("d86a8a"), Color("2d2438")),
-		_make("Mint / Teal", Color("c9f2e0"), Color("3f9e8a"), Color("1c2f30")),
-		_make("White / Slate", Color("eef1f6"), Color("5f6a80"), Color("2b2f3a")),
+		_make("Blue", Color("8ACFF8"), Color("3987ff"), Color("425B9A")),
+		_make("Pink", Color("F7ADAD"), Color("F29191"), Color("BD5579")),
+		_make("Green", Color("a7f3d0"), Color("10b981"), Color("186049")),
+		_make("Lavender", Color("e0c7ff"), Color("9254ff"), Color("500071")),
 	]
 
 static func _make(name: String, off: Color, on: Color, bg: Color) -> ColorScheme:
