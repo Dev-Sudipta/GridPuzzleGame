@@ -1,0 +1,80 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=4
+
+_global_script_classes=[ {
+"base": "Resource",
+"class": "ColorScheme",
+"language": "GDScript",
+"path": "res://scripts/config/color_scheme.gd"
+}, {
+"base": "Reference",
+"class": "ColorSchemeLibrary",
+"language": "GDScript",
+"path": "res://scripts/config/color_scheme_library.gd"
+}, {
+"base": "Reference",
+"class": "FormatUtils",
+"language": "GDScript",
+"path": "res://scripts/utils/format_utils.gd"
+}, {
+"base": "Resource",
+"class": "GameConfig",
+"language": "GDScript",
+"path": "res://scripts/config/game_config.gd"
+}, {
+"base": "Reference",
+"class": "GameResult",
+"language": "GDScript",
+"path": "res://scripts/services/game_result.gd"
+}, {
+"base": "Reference",
+"class": "GridModel",
+"language": "GDScript",
+"path": "res://scripts/core/grid_model.gd"
+}, {
+"base": "Reference",
+"class": "TogglePatterns",
+"language": "GDScript",
+"path": "res://scripts/core/toggle_patterns.gd"
+} ]
+_global_script_class_icons={
+"ColorScheme": "",
+"ColorSchemeLibrary": "",
+"FormatUtils": "",
+"GameConfig": "",
+"GameResult": "",
+"GridModel": "",
+"TogglePatterns": ""
+}
+
+[application]
+
+config/name="Lights Out Grid"
+run/main_scene="res://scenes/menu.tscn"
+
+[autoload]
+
+Router="*res://scripts/services/scene_router.gd"
+Session="*res://scripts/services/game_session.gd"
+Transition="*res://scenes/transition.tscn"
+
+[display]
+
+window/size/width=720
+window/size/height=1280
+window/size/test_width=540
+window/size/test_height=960
+window/handheld/orientation="portrait"
+window/stretch/mode="2d"
+window/stretch/aspect="keep"
+
+[rendering]
+
+environment/default_clear_color=Color( 0.04, 0.07, 0.15, 1 )

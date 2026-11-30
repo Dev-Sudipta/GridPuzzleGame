@@ -1,25 +1,65 @@
-# Godot 4.2+ specific ignores
-~*.dll
-
-# Godot 4+ specific ignores
-.godot/
-.nomedia
-
 # Godot-specific ignores
+
+# Imported assets (automatically generated)
 .import/
+
+# Exported builds
 export.cfg
-export_credentials.cfg
-*.tmp
+export_presets.cfg
 
-# Imported translations (automatically generated from CSV files)
-*.translation
+# Godot editor settings (local)
+.editor/
+*.godot/
+*.import
 
-# Mono-specific ignores
+# Mono / C# (if using Godot with .NET)
 .mono/
 data_*/
-mono_crash.*.json
+*.csproj
+*.sln
 
-# Export outputs
+# Temporary files
+*.tmp
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+
+# Godot cache files
+.cache/
+
+# Crash logs
+crashlog.txt
+
+# Android build (if exporting)
+android/
+
+# iOS build (if exporting)
+ios/
+
+# Web export
+html5/
+
+# Debug symbols
+*.pdb
+
+# Visual Studio / VSCode
+.vscode/
+.idea/
+*.code-workspace
+
+# Compiled binaries
 *.exe
-# Uncomment if your project does not version PCK files as runtime dependencies.
-# *.pck
+*.dll
+*.so
+*.dylib
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
