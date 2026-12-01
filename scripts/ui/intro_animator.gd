@@ -2,7 +2,7 @@ extends Control
 
 export var start_delay := 0.15             
 export var step := 0.08                     
-export var duration := 0.4
+export var duration := 0.2
 export(Array, String) var skip_names := []  
 
 var _tween := Tween.new()

@@ -33,13 +33,17 @@ func _ready() -> void:
 
 func _on_size_selected(index: int) -> void:
 	Session.config.grid_size = _size_option.get_item_id(index)
+	AudioManager.play_sfx("buttonclick")
 
 func _on_scheme_selected(index: int) -> void:
 	Session.config.scheme = _schemes[_scheme_option.get_item_id(index)]
 	_background.color = Session.config.scheme.background
+	AudioManager.play_sfx("buttonclick")
 
 func _on_start_pressed() -> void:
 	SceneManager.go_to(SceneManager.Screen.GAMEPLAY)
+	AudioManager.play_sfx("buttonclick")
 
 func _on_quit_pressed() -> void:
 	get_tree().quit()
+	AudioManager.play_sfx("buttonclick")

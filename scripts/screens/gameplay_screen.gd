@@ -61,6 +61,7 @@ func _on_item_pressed(x: int, y: int) -> void:
 	if _finished:
 		return
 	_moves += 1
+	AudioManager.play_sfx("gridclick")
 	_update_moves_label()
 	_model.press(x, y) 
 	var limit: int = Session.config.move_limit
@@ -75,9 +76,11 @@ func _on_reset_pressed() -> void:
 	_elapsed = 0.0
 	_update_moves_label()
 	_update_time_label()
+	AudioManager.play_sfx("buttonclick")
 
 func _on_menu_pressed() -> void:
 	SceneManager.go_to(SceneManager.Screen.MENU)
+	AudioManager.play_sfx("buttonclick")
 
 
 
@@ -107,6 +110,7 @@ func _update_time_label() -> void:
 
 func _finish(won: bool) -> void:
 	_finished = true
+	AudioManager.play_sfx("win")
 	Session.last_result = GameResult.new(won, _moves, _elapsed, Session.config.grid_size)
 	yield(get_tree().create_timer(0.6), "timeout") 
 	SceneManager.go_to(SceneManager.Screen.RESULT)
